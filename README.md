@@ -1,2 +1,12 @@
-# Business-Website
-Website setup for testing concept
+# Business Website
+
+Repository for managing the business website.
+
+## Project Structure
+- documentation/
+- website/
+
+## Website Technology
+- PHP
+- CSS
+- JavaScript
